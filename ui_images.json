@@ -1,0 +1,451 @@
+{
+ "option.pimg": {
+  "9149": "TITLE",
+  "9146": "TITLE",
+  "9143": "TITLE",
+  "9150": "RESET",
+  "9147": "RESET",
+  "9144": "RESET",
+  "9151": "QUIT",
+  "9148": "QUIT",
+  "9145": "QUIT",
+  "9142": "BACK",
+  "9141": "BACK",
+  "9140": "BACK",
+  "8876": "Others (F)",
+  "8870": "Others (M)",
+  "8864": "Poiman",
+  "8858": "Karen",
+  "8852": "Reina",
+  "8846": "Tsubaki",
+  "8987": "VOICE",
+  "8979": "VOICE",
+  "8978": "VOICE",
+  "8989": "SPEED",
+  "8984": "SPEED",
+  "8982": "SPEED",
+  "8988": "NORMAL",
+  "8983": "NORMAL",
+  "8981": "NORMAL",
+  "8992": "ALL",
+  "8991": "ALL",
+  "8990": "ALL",
+  "8995": "READ ONLY",
+  "8994": "READ ONLY",
+  "8993": "READ ONLY",
+  "8693": "WINDOW",
+  "8692": "WINDOW",
+  "8691": "WINDOW",
+  "8696": "FULLSCREEN",
+  "8695": "FULLSCREEN",
+  "8694": "FULLSCREEN",
+  "8699": "STOP",
+  "8698": "STOP",
+  "8697": "STOP",
+  "8702": "CONTINUE",
+  "8701": "CONTINUE",
+  "8700": "CONTINUE",
+  "8912": "Unread Color",
+  "8896": "Read Color",
+  "9198": [
+   "Screen Mode",
+   "Effects",
+   "Auto After Choice",
+   "Voice Cut",
+   "Auto Cursor Move",
+   "Skip After Choice"
+  ],
+  "8976": [
+   "Text Speed",
+   "Window Opacity",
+   "Auto Mode Speed",
+   "Color Settings",
+   "Auto Mode Pattern",
+   "Font",
+   "Recolor Read Choices",
+   "Unread Skip",
+   "Recolor Read Text",
+   "CTRL Skip"
+  ],
+  "9219": [
+   "Master Volume",
+   "Sound Effects",
+   "Character Voice Volume",
+   "BGM Volume",
+   "BGM Volume During Voice",
+   "Show BGM Title"
+  ],
+  "8663": [
+   "Confirm Save",
+   "Confirm Backlog Scene Jump",
+   "Reset to Default",
+   "Confirm Overwrite",
+   "Confirm Next Choice",
+   "Confirm Return to Gallery",
+   "Confirm Load",
+   "Confirm Previous Choice",
+   "Confirm Quick Save",
+   "Confirm Return to Title",
+   "Confirm Quick Load",
+   "Confirm Quit"
+  ],
+  "8644": {
+   "mode": "manual",
+   "size": 25,
+   "boxes": [
+    [
+     306,
+     0,
+     420,
+     30,
+     "About"
+    ],
+    [
+     358,
+     36,
+     482,
+     66,
+     "Save Screen"
+    ],
+    [
+     410,
+     73,
+     532,
+     104,
+     "Load Screen"
+    ],
+    [
+     462,
+     110,
+     644,
+     142,
+     "Toggle Fullscreen"
+    ],
+    [
+     90,
+     168,
+     194,
+     200,
+     "Cancel"
+    ],
+    [
+     774,
+     0,
+     878,
+     30,
+     "Backlog"
+    ],
+    [
+     830,
+     36,
+     954,
+     66,
+     "Auto Mode"
+    ],
+    [
+     878,
+     73,
+     1020,
+     104,
+     "Skip Mode"
+    ],
+    [
+     930,
+     110,
+     1054,
+     142,
+     "Settings"
+    ],
+    [
+     1210,
+     0,
+     1354,
+     30,
+     "Replay Voice"
+    ],
+    [
+     1258,
+     36,
+     1402,
+     66,
+     "Return to Title"
+    ],
+    [
+     1308,
+     73,
+     1452,
+     104,
+     "Quick Save"
+    ],
+    [
+     1362,
+     110,
+     1505,
+     142,
+     "Quick Load"
+    ],
+    [
+     88,
+     246,
+     192,
+     278,
+     "Backlog"
+    ],
+    [
+     88,
+     288,
+     232,
+     318,
+     "Previous Line"
+    ],
+    [
+     88,
+     328,
+     250,
+     360,
+     "Next Choice"
+    ],
+    [
+     88,
+     368,
+     276,
+     398,
+     "Auto Mode"
+    ],
+    [
+     88,
+     408,
+     152,
+     438,
+     "Save"
+    ],
+    [
+     88,
+     448,
+     228,
+     480,
+     "Skip Mode"
+    ],
+    [
+     1448,
+     230,
+     1645,
+     262,
+     "Scroll Backlog Up"
+    ],
+    [
+     1448,
+     278,
+     1645,
+     310,
+     "Scroll Backlog Down"
+    ],
+    [
+     1448,
+     330,
+     1675,
+     362,
+     "Hide Message Window"
+    ],
+    [
+     1448,
+     380,
+     1624,
+     412,
+     "Advance / Confirm"
+    ],
+    [
+     1448,
+     430,
+     1608,
+     462,
+     "Skip Text"
+    ],
+    [
+     88,
+     540,
+     270,
+     571,
+     "Skip Text"
+    ],
+    [
+     488,
+     540,
+     662,
+     571,
+     "Advance / Confirm"
+    ],
+    [
+     872,
+     540,
+     1032,
+     571,
+     "Previous Choice"
+    ],
+    [
+     1212,
+     540,
+     1276,
+     571,
+     "Load"
+    ],
+    [
+     1420,
+     540,
+     1504,
+     571,
+     "Panic Button"
+    ]
+   ]
+  }
+ },
+ "file.pimg": {
+  "11875": "QUIT",
+  "11870": "QUIT",
+  "11865": "QUIT",
+  "11879": "BACK",
+  "11874": "BACK",
+  "11869": "BACK",
+  "11878": "CONFIG",
+  "11873": "CONFIG",
+  "11868": "CONFIG",
+  "11876": "LOAD",
+  "11871": "LOAD",
+  "11866": "LOAD",
+  "11877": "SAVE",
+  "11872": "SAVE",
+  "11867": "SAVE",
+  "12076": "DELETE",
+  "12075": "DELETE",
+  "12074": "DELETE",
+  "12071": "COMMENT",
+  "12070": "COMMENT",
+  "12069": "COMMENT",
+  "12066": "SWAP",
+  "12065": "SWAP",
+  "12064": "SWAP",
+  "12061": "COPY",
+  "12060": "COPY",
+  "12059": "COPY"
+ },
+ "extra.pimg": {
+  "20014": "TITLE",
+  "20009": "TITLE",
+  "20004": "TITLE",
+  "19964": "QUIT",
+  "19963": "QUIT",
+  "19962": "QUIT",
+  "19959": "BACK",
+  "19958": "BACK",
+  "19957": "BACK",
+  "19954": "CONFIG",
+  "19953": "CONFIG",
+  "19952": "CONFIG",
+  "19949": "LOAD",
+  "19948": "LOAD",
+  "19947": "LOAD",
+  "19944": "SAVE",
+  "19943": "SAVE",
+  "19942": "SAVE",
+  "19936": "DELETE",
+  "19933": "DELETE",
+  "19930": "DELETE",
+  "19937": "COMMENT",
+  "19934": "COMMENT",
+  "19931": "COMMENT",
+  "19938": "SWAP",
+  "19935": "SWAP",
+  "19932": "SWAP",
+  "19929": "COPY",
+  "19928": "COPY",
+  "19927": "COPY"
+ },
+ "dialog.pimg": {
+  "3878": {
+   "max_width": 530,
+   "text": "Quit the game?",
+   "size": 28
+  },
+  "3877": {
+   "max_width": 530,
+   "text": "Delete this save?",
+   "size": 28
+  },
+  "3876": {
+   "max_width": 530,
+   "text": "Overwrite?",
+   "size": 28
+  },
+  "3875": {
+   "max_width": 530,
+   "text": "Overwrite this save?",
+   "size": 28
+  },
+  "3874": {
+   "max_width": 530,
+   "text": "Restore the default settings?",
+   "size": 28
+  },
+  "3873": {
+   "max_width": 530,
+   "text": "Return to the title screen?",
+   "size": 28
+  },
+  "3872": {
+   "max_width": 530,
+   "text": "Return to the previous choice?",
+   "size": 28
+  },
+  "3871": {
+   "max_width": 530,
+   "text": "Jump to the next choice?",
+   "size": 28
+  },
+  "3870": {
+   "max_width": 530,
+   "text": "Jump to this scene?",
+   "size": 28
+  },
+  "3869": {
+   "max_width": 530,
+   "text": "Quick load?",
+   "size": 28
+  },
+  "3868": {
+   "max_width": 530,
+   "text": "Quick save?",
+   "size": 28
+  },
+  "3867": {
+   "max_width": 530,
+   "text": "Load this save?",
+   "size": 28
+  },
+  "3866": {
+   "max_width": 530,
+   "text": "Save here?",
+   "size": 28
+  },
+  "3864": {
+   "max_width": 530,
+   "text": "Return to the gallery?",
+   "size": 28
+  },
+  "3851": {
+   "text": "Don't ask again",
+   "align": "left"
+  }
+ },
+ "warning.pimg": {
+  "224": {
+   "text": "Distributing this work over the internet without the permission of the rights holder infringes copyright and is illegal.\n\nKnowingly downloading illegally distributed copies is not private use and is also illegal.\nThank you for your understanding and cooperation.",
+   "size": 30,
+   "max_width": 1500
+  },
+  "225": {
+   "text": "WARNING",
+   "font": "SemiLight SemiCondensed",
+   "size": 60
+  }
+ }
+}

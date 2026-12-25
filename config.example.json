@@ -1,0 +1,8 @@
+{
+ "game_dir": "C:\\path\\to\\game folder (contains maid01.exe)",
+ "font": "fonts/sourcehansansjp-bold.otf",
+ "font_size": 36,
+ "wrap_width": 1200,
+ "max_lines": 3,
+ "auto_wrap": true
+}

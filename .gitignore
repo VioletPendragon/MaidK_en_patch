@@ -1,0 +1,25 @@
+# --- game-derived material: never publish ---
+dump/
+text/
+work/
+preview/
+dist/
+*.xp3
+*.scn
+*.pimg
+*.tlg
+# --- third-party / build output (see README for how to get them) ---
+hook/Detours/
+hook/bin/
+hook/*.obj
+hook/*.lib
+hook/*.exp
+fonts/
+# --- local ---
+.venv/
+__pycache__/
+*.pyc
+*.log
+.claude/
+installer/icon.ico
+config.json
