@@ -132,7 +132,7 @@ Re-run `make_dist.py` after every `tl.py build`.
 
 ## Menus, tips and dialogs (UI)
 
-Requires the project venv (`.venv`, has Pillow + numpy). Run from `D:\Games\Maid\maid_tl`:
+Requires the project venv (`.venv`, has Pillow + numpy). Run from the repository root:
 
 ```
 .venv\Scripts\python tools\ui_text.py      # ui_text.json   -> help/tips .txt + compiled .tjs strings

@@ -8,7 +8,7 @@ This file covers **what exists, how it works, what's done, the known pitfalls, a
 | What | Path |
 |---|---|
 | Game install | `game_dir` in `config.json` (exe: `maid01.exe`) |
-| Translation project | `D:\Games\Maid\maid_tl\` (this folder) |
+| Translation project | this repository's folder |
 | Patch output (what players get) | `<game>\version.dll` + `<game>\tl_patch\` |
 | Hook log | `<game>\krkrtl.log` (written only while `tl_dump\` or `tl_patch\` exists) |
 
