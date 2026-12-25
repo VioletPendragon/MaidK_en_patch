@@ -3,6 +3,9 @@
 Fan English translation of **Maid Kyouiku** (Kyockcho), DMM release ver1.00.
 **Adult (18+) content.** This repository contains no game files. You need your own legitimately purchased copy.
 
+> [!IMPORTANT]
+> This repository will be removed when the game is released on Steam. Please support the official release.
+
 ![In-game dialogue with the English patch](docs/screenshot.png)
 ![Translated settings screen](docs/screenshot_config.png)
 
