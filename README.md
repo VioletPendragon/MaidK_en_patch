@@ -3,7 +3,8 @@
 Fan English translation of **Maid Kyouiku** (Kyockcho), DMM release ver1.00.
 **Adult (18+) content.** This repository contains no game files. You need your own legitimately purchased copy.
 
-![In-game screenshot with the English patch](docs/screenshot.png)
+![In-game dialogue with the English patch](docs/screenshot.png)
+![Translated settings screen](docs/screenshot_config.png)
 
 Covered: the whole story (49 scenarios, 7,588 lines), speaker names, chapter titles, menus, buttons, config screens,
 dialogs, hover tips and the startup warning.
